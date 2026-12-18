@@ -1,4 +1,4 @@
-# Miguel Caballero — Portfolio
+# Miguel Caballero — Portfolio 
 
 Personal portfolio website built with React and TypeScript, showcasing my experience, projects, and skills as software developer.
 
