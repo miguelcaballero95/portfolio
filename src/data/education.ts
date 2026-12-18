@@ -9,7 +9,7 @@ export interface Education {
 export const education: Education[] = [
   {
     period: "Sep 2023 – Dec 2026",
-    title: "Advanced Diploma, Computer Systems Technology – Software Development",
+    title: "Ontario College Advanced Diploma, Computer Systems Technology – Software Development",
     institution: "Mohawk College, Hamilton, Ontario",
     description:
       "Focused on software development, including backend development, databases, and system design. Recipient of the Dean's Honours List.",

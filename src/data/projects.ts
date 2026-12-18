@@ -13,22 +13,22 @@ export const projects = [
   {
     name: 'StallSpot',
     type: "Academic / Capstone Project",
-    description: "Event management platform for organizing markets fairs, and other outdoor events, with role-based workflows.",
-    stack: "Laravel, Inertia, Pest, Laravel Cloud",
+    description: "Full-stack platform that replaces spreadsheets and messages for coordinating vendors at markets, craft fairs and food festivals, with organizer and vendor roles and an approval workflow for stand applications.",
+    stack: "Laravel, React, Inertia, MySQL, Pest, GitHub Actions",
     details: "Role-based access control separates Organizer and Vendor permissions: organizers create events, define stand inventory, upload event maps, and approve or reject vendor applications; vendors browse events and apply to specific stands. A relational schema tracks events, stands, and applications to prevent double-booking at the database level. Payment processing is intentionally out of scope — the focus is the application and management workflow.",
     images: [
       '/images/stallspot/home.webp',
       '/images/stallspot/register.webp',
     ],
-    website: '',
+    website: 'https://rich-darkgoldenrod-reindeer-95.hostingersite.com/',
     github: 'https://github.com/miguelcaballero95/capstone-project'
   },
   {
     name: "Makerteca",
-    type: "Client Project",
-    description: "Online platform with a wide catalog of maker activities tied to the school curriculum, organized by subject and grade level to make it quick and easy to run Maker/STEAM classes.",
-    stack: "WordPress, PHP, React Native (Expo), Next.js",
-    details: "Ongoing work across Makerteca's full stack: maintaining and modernizing a custom WordPress theme and plugin, building and supporting a React Native mobile app with Expo, and developing a new Next.js frontend.",
+    type: "Professional Project · Hacedores",
+    description: "Online platform with a catalog of maker activities tied to the school curriculum, organized by subject and grade level to make Maker/STEAM classes quick to run. Used by 500+ registered users across 30 institutions.",
+    stack: "WordPress, PHP, MySQL",
+    details: "Built as the sole developer at Hacedores, from data model to launch. The platform is used by 500+ registered users across 30 institutions.",
     images: [
       '/images/makerteca/home.webp',
       '/images/makerteca/login.webp',
@@ -38,22 +38,6 @@ export const projects = [
     ],
     website: 'https://makerteca.com',
     github: ''
-  },
-  {
-    name: "VandVoyage Trip Tool",
-    type: "Academic / Team Project",
-    description: "A Trip tool for group travellers that prioritizes overall trip fit over the cheapest fare.",
-    stack: "React, TypeScript, Netlify",
-    details: "Built with a school team. Rather than optimizing purely for price, it weighs amenities, baggage, and trip fit to avoid the hidden trade-offs of bottom-dollar fares. Users describe their trip through guided prompts and an amenities checklist, and the tool filters and ranks flights against those preferences. I built the React frontend, integrated APIs for live data and AI-assisted research, and handled backend calls through Netlify server actions.",
-    images: [
-      '/images/vandvoyage/home.webp',
-      '/images/vandvoyage/login.webp',
-      '/images/vandvoyage/results.webp',
-      '/images/vandvoyage/single.webp',
-      '/images/vandvoyage/filters.webp',
-    ],
-    website: "https://vandvoyage.netlify.app/",
-    github: "https://github.com/miguelcaballero95/mohawk-vandvoyage",
   },
   {
     name: "Gravity Forms to Jobber Integration",

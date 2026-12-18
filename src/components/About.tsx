@@ -8,12 +8,11 @@ export const About = () => {
         Software developer focused on backend and DevOps.
       </h1>
       <p className="mt-8 max-w-xl text-lg leading-8 text-white/50">
-        I'm Miguel, a software developer with a focus on backend and DevOps. Currently, I'm working as a
-        Platform Engineer at Procor Limited while finishing Software
-        Development at Mohawk College. My work centers on building strong, scalable backend systems and
-        implementing DevOps practices, and I'm also comfortable working across the frontend when needed.
-        Right now, I'm looking for a backend, full-stack, DevOps, or cloud engineering role where
-        I can keep building on this foundation.
+        I'm Miguel, a backend-focused developer in Hamilton, Ontario, with 5+ years building web
+        applications in PHP. I work part-time as a Platform Engineer at Procor Limited, where I build
+        automations across Jira, Confluence and Jenkins and maintain CI/CD pipelines. I recently completed
+        an Ontario College Advanced Diploma in Software Development at Mohawk College. I'm now building with
+        Java and Spring Boot and looking for backend or DevOps roles.
       </p>
       <div className="mt-10 flex items-center gap-5 text-xs text-white/50">
         <a
