@@ -1,4 +1,4 @@
-import { useState } from "react"
+import { useEffect, useState } from "react"
 import { About } from "./components/About"
 import { EducationAndCertifications } from "./components/EducationAndCertifications"
 import { ExperienceModal } from "./components/ExperienceModal"
@@ -19,6 +19,17 @@ export default function App() {
   const [activeSlide, setActiveSlide] = useState(0)
   const project = selectedProject === null ? null : projects[selectedProject]
   const experience = selectedExperience === null ? null : experiences[selectedExperience]
+
+  const isModalOpen = project !== null || experience !== null
+
+  useEffect(() => {
+    if (!isModalOpen) return
+    const previousOverflow = document.body.style.overflow
+    document.body.style.overflow = "hidden"
+    return () => {
+      document.body.style.overflow = previousOverflow
+    }
+  }, [isModalOpen])
 
   return (
     <main className="min-h-screen bg-[#0b0c0e] text-[#f3f3ef] selection:bg-[#d9ff63] selection:text-[#0b0c0e]">

@@ -15,7 +15,7 @@ export const ProjectModal = ({ project, activeSlide, setActiveSlide, setSelected
       aria-labelledby="project-title"
       className="fixed inset-0 z-50 flex items-center justify-center bg-[#0b0c0e]/90 p-6 backdrop-blur-sm"
       onClick={() => setSelectedProject(null)}>
-      <div className="relative w-full max-w-2xl border border-white/15 bg-[#111316] p-6 sm:p-10" onClick={(event) => event.stopPropagation()}>
+      <div className="relative max-h-[90vh] w-full max-w-2xl overflow-y-auto border border-white/15 bg-[#111316] p-6 sm:p-10" onClick={(event) => event.stopPropagation()}>
         <button
           type="button"
           aria-label="Close project details"
