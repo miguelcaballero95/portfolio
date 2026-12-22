@@ -8,7 +8,7 @@ export const About = () => {
         Software developer focused on backend and DevOps.
       </h1>
       <p className="mt-8 max-w-xl text-lg leading-8 text-white/50">
-        I'm Miguel, a backend-focused developer in Hamilton, Ontario, with 5+ years building web
+        I'm Miguel, a software developer in Hamilton, Ontario, with 5+ years building web
         applications in PHP. I work part-time as a Platform Engineer at Procor Limited, where I build
         automations across Jira, Confluence and Jenkins and maintain CI/CD pipelines. I recently completed
         an Ontario College Advanced Diploma in Software Development at Mohawk College. I'm now looking for 
