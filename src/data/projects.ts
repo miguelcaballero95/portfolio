@@ -14,7 +14,7 @@ export const projects = [
     name: 'StallSpot',
     type: "Academic / Capstone Project",
     description: "Full-stack platform that replaces spreadsheets and messages for coordinating vendors at markets, craft fairs and food festivals, with organizer and vendor roles and an approval workflow for stand applications.",
-    stack: "Laravel, React, Inertia, MySQL, Pest, GitHub Actions",
+    stack: "Laravel, React, Inertia, MySQL, Pest, Playwright, GitHub Actions",
     details: "Role-based access control separates Organizer and Vendor permissions: organizers create events, define stand inventory, upload event maps, and approve or reject vendor applications; vendors browse events and apply to specific stands. A relational schema tracks events, stands, and applications to prevent double-booking at the database level. Payment processing is intentionally out of scope — the focus is the application and management workflow.",
     images: [
       '/images/stallspot/home.webp',
