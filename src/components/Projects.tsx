@@ -1,4 +1,5 @@
 import type { Project } from "@/data/projects";
+import { ExternalLink, GitBranch } from "lucide-react";
 interface Props {
   projects: Project[];
   setSelectedProject: (index: number) => void;
@@ -13,22 +14,41 @@ export const Projects = ({ projects, setSelectedProject, setActiveSlide }: Props
         <div className="grid gap-3 divide-y divide-white/10">
           {
             projects.map((item, index) => (
-              <button
-                type="button"
-                onClick={() => { setSelectedProject(index); setActiveSlide(0) }}
+              <article
                 key={item.name}
-                className="group grid cursor-pointer w-full gap-4  py-5 text-left first:pt-0 sm:grid-cols-[32px_1fr_auto] sm:items-start sm:gap-6">
+                className="group relative grid w-full cursor-pointer gap-4 py-5 first:pt-0 sm:grid-cols-[32px_1fr_auto] sm:items-start sm:gap-6">
                 <span className="text-xs text-white/25">0{index + 1}</span>
-                <div>
-                  <div className="flex items-center gap-3">
-                    <h3 className="text-lg tracking-[-0.02em] text-white transition-colors group-hover:text-[#d9ff63]">{item.name}</h3>
-                  </div>
+                <button
+                  type="button"
+                  onClick={() => { setSelectedProject(index); setActiveSlide(0) }}
+                  className="cursor-pointer text-left after:absolute after:inset-0 after:content-['']">
+                  <h3 className="text-lg tracking-[-0.02em] text-white transition-colors group-hover:text-[#d9ff63]">{item.name}</h3>
                   <p className="mt-2 max-w-md text-sm leading-6 text-white/45">{item.description}</p>
                   <span className="mt-3 inline-block text-xs text-white/60 underline decoration-white/20 underline-offset-4 transition-colors group-hover:text-[#d9ff63] group-hover:decoration-[#d9ff63]/60">View details</span>
-                  <p className="mt-4 text-xs text-white/25">{item.stack}</p>
+                  <span className="mt-4 block text-xs text-white/25">{item.stack}</span>
+                </button>
+                <div className="flex flex-col items-start gap-3 sm:items-end sm:pt-1">
+                  <span className="text-xs text-white/30">{item.type}</span>
+                  {item.website && (
+                    <a
+                      href={item.website}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="relative z-10 inline-flex items-center gap-2 text-xs text-white/55 transition-colors hover:text-[#d9ff63]">
+                      <ExternalLink aria-hidden="true" className="size-3.5" />Visit website
+                    </a>
+                  )}
+                  {item.github && (
+                    <a
+                      href={item.github}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="relative z-10 inline-flex items-center gap-2 text-xs text-white/55 transition-colors hover:text-[#d9ff63]">
+                      <GitBranch aria-hidden="true" className="size-3.5" />View code
+                    </a>
+                  )}
                 </div>
-                <span className="text-xs text-white/30 sm:pt-1">{item.type}</span>
-              </button>
+              </article>
             ))
           }
         </div>
