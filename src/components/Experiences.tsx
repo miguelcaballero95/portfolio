@@ -1,5 +1,4 @@
 import type { Experience } from "@/data/experiences";
-import { ArrowUpRight } from "lucide-react";
 
 interface Props {
   experiences: Experience[];
@@ -20,7 +19,7 @@ export const Experiences = ({ experiences, setSelectedExperience }: Props) => {
                 type="button"
                 key={item.period}
                 onClick={() => setSelectedExperience(index)}
-                className="group grid w-full gap-3 py-6 text-left first:pt-0 sm:grid-cols-[150px_1fr_auto] sm:gap-8">
+                className="group grid cursor-pointer w-full gap-3 py-6 text-left first:pt-0 sm:grid-cols-[150px_1fr] sm:gap-8">
                 <p className="text-xs text-white/35">
                   {item.period}
                 </p>
@@ -31,13 +30,11 @@ export const Experiences = ({ experiences, setSelectedExperience }: Props) => {
                   <p className="mt-2 max-w-lg text-sm leading-6 text-white/45">
                     {item.description}
                   </p>
+                  <span className="mt-3 inline-block text-xs text-white/60 underline decoration-white/20 underline-offset-4 transition-colors group-hover:text-[#d9ff63] group-hover:decoration-[#d9ff63]/60">View details</span>
                   <p className="mt-4 text-xs text-white/25">
                     {item.technologies}
                   </p>
                 </div>
-                <ArrowUpRight
-                  aria-hidden="true"
-                  className="mt-1 hidden size-4 text-white/25 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-[#d9ff63] sm:block" />
               </button>
             ))
           }
