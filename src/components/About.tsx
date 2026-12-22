@@ -11,8 +11,8 @@ export const About = () => {
         I'm Miguel, a backend-focused developer in Hamilton, Ontario, with 5+ years building web
         applications in PHP. I work part-time as a Platform Engineer at Procor Limited, where I build
         automations across Jira, Confluence and Jenkins and maintain CI/CD pipelines. I recently completed
-        an Ontario College Advanced Diploma in Software Development at Mohawk College. I'm now building with
-        Java and Spring Boot and looking for backend or DevOps roles.
+        an Ontario College Advanced Diploma in Software Development at Mohawk College. I'm now looking for 
+        backend or DevOps roles.
       </p>
       <div className="mt-10 flex items-center gap-5 text-xs text-white/50">
         <a
